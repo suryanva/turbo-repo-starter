@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Testing
+/coverage
+.nyc_output
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+!.next/cache/ # optional, but turbo doesn't need to cache Next.js cache usually. Actually, let's just ignore the whole .next/ folder since we output dist/ and build artifacts.
+# Wait, let's keep `.next/` completely ignored:
+.next/
+
+# Package-specific build outputs
+packages/*/dist/
+apps/*/dist/
+
+# Turbo
+.turbo/
+apps/*/.turbo/
+packages/*/.turbo/
+
+# TS build info
+*.tsbuildinfo
+next-env.d.ts
+
+# Debug & Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.env.*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor & IDE configurations
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
